@@ -1,0 +1,27 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#555"/>
+      <stop offset="100%" stop-color="#222"/>
+    </linearGradient>
+    <clipPath id="bite">
+      <rect x="0" y="0" width="32" height="32"/>
+      <circle cx="23" cy="17" r="6" fill="white"/>
+    </clipPath>
+  </defs>
+  <!-- Apple body clipped with bite -->
+  <g>
+    <!-- Leaf -->
+    <path d="M17 4 C17 2, 15 1, 13 2 C11 3, 11 5, 12 6 C13 7, 15 7, 16 6 C17 5, 17 4, 17 4Z" fill="url(#g)"/>
+    <!-- Stem -->
+    <rect x="15.5" y="6" width="1" height="3" rx="0.5" fill="url(#g)"/>
+    <!-- Main body - apple silhouette with bite -->
+    <path d="M16 8 C10 8, 8 12, 8 16 C8 21, 10 26, 16 26 C22 26, 24 21, 24 16 C24 12, 22 8, 16 8Z" fill="url(#g)"/>
+    <!-- Bite cutout -->
+    <circle cx="23" cy="17" r="5.5" fill="white"/>
+    <!-- Inner apple shape (with bite built in) -->
+    <path d="M16 8 C10 8, 8 12, 8 16 C8 21, 10 26, 16 26 C19 26, 21.5 24, 23 21 L23 21 C22 19, 20 18, 20 16 C20 14, 22 13, 23 11 C21 9, 19 8, 16 8Z" fill="url(#g)"/>
+    <!-- Highlight -->
+    <ellipse cx="13" cy="15" rx="2" ry="3" fill="rgba(255,255,255,0.2)"/>
+  </g>
+</svg>
